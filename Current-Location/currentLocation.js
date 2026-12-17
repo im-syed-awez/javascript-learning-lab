@@ -2,6 +2,7 @@
  
 # Author: Awez Syed
 # contact: syedawez9022@gmail.com
+# use this currentLocaion.js to view it on webpage
 
 ###########################*/
 const body = document.querySelector("body");
