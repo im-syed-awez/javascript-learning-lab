@@ -1,0 +1,40 @@
+/* Shared styles for all buttons */
+.btn {
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-weight: 550;
+    cursor: pointer;
+}
+
+/* Specific button variations */
+.btn-start {
+    color: #66FF00;
+    border: 2px solid green;
+    background-color: transparent;
+}
+
+.btn-stop {
+    color: red;
+    border: 2px solid red;
+    background-color: transparent;
+}
+
+.btn-reset {
+    color: #FEFCF2;
+    color: #FEFCF2;
+    border: 2px solid darkgrey;
+    background-color: transparent;
+}
+
+.btn-start:hover{
+    color: darkgreen;
+    background-color: lightgreen;
+}
+.btn-stop:hover{
+    color: darkred;
+    background-color: #FFCCCB;
+}
+.btn-reset:hover{
+    color: #222222;
+    background-color: lightgrey;
+}
